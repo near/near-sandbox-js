@@ -1,5 +1,11 @@
 # near-sandbox
 
+## 0.3.6
+
+### Patch Changes
+
+- c94d066: Update nearcore version to 2.14.1
+
 ## 0.3.5
 
 ### Patch Changes
