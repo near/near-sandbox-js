@@ -1,5 +1,11 @@
 # near-sandbox
 
+## 0.3.7
+
+### Patch Changes
+
+- 568866c: Update nearcore version to 2.15.3
+
 ## 0.3.6
 
 ### Patch Changes
